@@ -6,7 +6,7 @@ title = "Arthur Leung"
 
 Hi, I'm Arthur. I study how complex traits evolve, using photosynthesis as my example. Most plants use C<sub>3</sub> photosynthesis, but C<sub>4</sub> photosynthesis has evolved from it more than 60 times. I compare species and grow plants under past and future CO<sub>2</sub> to work out how that happened, and what it means for plants in a changing climate.
 
-I recently started a short postdoc working on the evolution of C<sub>4</sub> photosynthesis with Tammy Sage at the <a href='https://eeb.utoronto.ca'>Dept. of EEB, University of Toronto</a>.
+I am a postdoc working on the evolution of C<sub>4</sub> photosynthesis with Tammy Sage at the <a href='https://eeb.utoronto.ca'>Dept. of EEB, University of Toronto</a>.
 
 I completed my PhD at the University of Toronto, where I worked with Rowan Sage on a dissertation entitled "Nascent physiologies in the evolutionary assembly of C<sub>2</sub> photosynthesis".
 
